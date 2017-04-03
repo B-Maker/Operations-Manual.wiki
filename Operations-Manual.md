@@ -26,5 +26,5 @@ We’ve agreed on a structure where all building-related issues will be filtered
 
 ## Active Working Groups
 
-* Security
+* Security System WG
 
