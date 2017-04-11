@@ -29,7 +29,7 @@ _______________________________________
 
 Active Working Groups
 
-[[Security]]
+[[Security System WG]]
 
 ________________________________________
 [[Maintenance]]
