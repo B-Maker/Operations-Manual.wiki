@@ -2,19 +2,19 @@
 
 * Maintenance Schedules (Google Calendar)
 
-** Sharpening
+   * Sharpening
 
-** Tool Maintenance
+   * Tool Maintenance
 
-** Cleaning
+   * Cleaning
 
 * Google forms for data collection
 
-** Something has been cleaned
+   * Something has been cleaned
 
-** Something is dirty
+   * Something is dirty
 
-**Something was left in a sorry state
+   *Something was left in a sorry state
 
 Woodshop 
 Monthly full dusting
