@@ -14,7 +14,7 @@
 
    * Something is dirty
 
-   *Something was left in a sorry state
+   * Something was left in a sorry state
 
 Woodshop 
 Monthly full dusting
