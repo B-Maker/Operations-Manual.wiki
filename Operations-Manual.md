@@ -2,7 +2,7 @@
                                          **Operations Manual**
 
 The Building Committee has agreed on a structure where all building-related issues will be filtered into 4 categories: Personnel, Maintenance, Infrastructure and Workspaces. This document will be hyperlinked to related documents, all of which is meant to be a living document as we build a system to run the operations of the facility. This is the operations manual. Every so often all or portions of this document can be quickly ported and ratified into up-to-date standing SOP’s as needed. 
-
+_______________________________________
 **Personnel**
 _______________________________________
 **Active Building Committee Members**
@@ -14,19 +14,21 @@ _______________________________________
 * Dave
 
 **Workspace Lead Hands**
+
 (Unconfirmed lead hands have ? to indicate)
-Woodshop: Bradley (778-257-8587)
-Fabshop: Pierre
-Hack Room: Jon  
-Electronics Room: Ron Ron
-Design Lab: Vaughn
-Craftorium: Meagan
-Lounge/kitchen: Dave
-Pottery Studio: Amanda Eccleston, Cheetie, Janet Whitehead 
-Kitchen/mudroom: Ashley
-Classroom: Kile
+* Woodshop: Bradley (778-257-8587)
+* Fabshop: Pierre
+* Hack Room: Jon  
+* Electronics Room: Ron Ron
+* Design Lab: Vaughn
+* Craftorium: Meagan
+* Lounge/kitchen: Dave
+* Pottery Studio: Amanda Eccleston, Cheetie, Janet Whitehead 
+* Kitchen/mudroom: Ashley
+* Classroom: Kile
 
 Active Working Groups
+
 [[Security]]
 
 ________________________________________
@@ -34,36 +36,7 @@ ________________________________________
 ________________________________________
 
 
-Woodshop 
-Monthly full dusting
-Fabshop
-Laser Cutter
-Monthly 
-Weekly 
-Per use 
-Monthly deep clean
-Washrooms
-Weekly 
-    
-Develop a way to track chores done
-Google?
-QR codes?
-Broken window in electronics room!!! Since forever
 
-WorkSpaces
-Mudroom
-Kitchen
-Lounge
-Hackroom
-Electronics lab
-Office
-Hallways and stairwells
-Woodshop
-Metal shop
-Classroom
-Pottery Studio
-Design Lab
-Craftorium
 
 Infrastructure
 Consumables
