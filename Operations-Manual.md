@@ -26,18 +26,22 @@ _______________________________________
 * Kitchen/mudroom: Ashley
 * Classroom: Kile
 
-Active Working Groups
+**Active Working Groups**
 
-[[**Security System WG**]]
+[[Security System WG]]
 
 ________________________________________
-[[**Maintenance**]]
+**Maintenance**
 ________________________________________
 
+[[Cleaning]]
+[[Tool Maintenance]]
+[[Building Maintenance]]
 
 
-
-Infrastructure
+________________________________________
+**Infrastructure**
+________________________________________
 Consumables
 Google form to alert for more supplies
 QR code
@@ -53,8 +57,21 @@ Tool maintenance
 Labelling
 Tools
 
+_______________________________________
+**Workspaces**
+_______________________________________
 
-Pottery Studio
+[[Mudroom/Kitchen]]
+[[Lounge]]
+[[Hackroom]]
+[[Electronics Room]]
+[[Fabshop]]
+[[Woodshop]]
+[[Classroom]]
+[[Clay Space]]
+[[Design Lab]]
+[[Craftorium]]
+
 $250 approved for the floor/tables installation
 Upgrades
 Air Compressor
