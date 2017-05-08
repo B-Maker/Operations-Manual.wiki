@@ -14,7 +14,6 @@ _______________________________________
 
 **Workspace Lead Hands**
 
-(Unconfirmed lead hands have ? to indicate)
 * Woodshop: Bradley (778-257-8587)
 * Fabshop: Pierre
 * Hack Room: Jon  
@@ -35,7 +34,9 @@ ________________________________________
 ________________________________________
 
 [[Cleaning]]
+
 [[Tool Maintenance]]
+
 [[Building Maintenance]]
 
 
@@ -62,14 +63,23 @@ _______________________________________
 _______________________________________
 
 [[Mudroom/Kitchen]]
+
 [[Lounge]]
+
 [[Hackroom]]
+
 [[Electronics Room]]
+
 [[Fabshop]]
+
 [[Woodshop]]
+
 [[Classroom]]
+
 [[Clay Space]]
+
 [[Design Lab]]
+
 [[Craftorium]]
 
 $250 approved for the floor/tables installation
