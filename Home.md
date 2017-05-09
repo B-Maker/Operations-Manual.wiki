@@ -66,22 +66,17 @@ ________________________________________
 **Infrastructure**
 ________________________________________
 
-Consumables
-Google form to alert for more supplies
-QR code
+[[Potential Projects List]]
 
-Cleaning Supplies
-Supplies by shop
+[[Security WG]]
 
-Signage, labeling, record keeping
-Signage (talk to Vaughn)
-Cleaning protocols
-Tool maintenance
+**Current Development**
 
-Labelling
-Tools
+* Cleaning Supplies 
+* Signage, labeling
+* Member Storage
+* Material Storage
 
-Air Compressor, Need air dryer or filter
 
 _______________________________________
 **Workspaces**
@@ -112,18 +107,13 @@ _______________________________________
 
 
 
-Member storage
-Material Storage
-Security
-Woodshop Dust collection
+
+
 2-way door for kitchen/mudroom with window
-Electrical to the sander and radial arm
-Light and or camera out back (Vaughn is talking to friend 
-Bradley(next door) and Vaughn working on tidying up the back yard
+
+
 Possible deck out back
-A list of upgrades that we need to the landlord to get for us in order to consider staying for a full term of 3 years
-New stairs on the woodshop
-New roof
+
 
 
 
