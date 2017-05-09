@@ -43,6 +43,7 @@ ________________________________________
 ________________________________________
 **Infrastructure**
 ________________________________________
+
 Consumables
 Google form to alert for more supplies
 QR code
@@ -57,6 +58,8 @@ Tool maintenance
 
 Labelling
 Tools
+
+Air Compressor, Need air dryer or filter
 
 _______________________________________
 **Workspaces**
