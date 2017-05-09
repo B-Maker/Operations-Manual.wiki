@@ -82,12 +82,11 @@ _______________________________________
 
 [[Craftorium]]
 
-$250 approved for the floor/tables installation
-Upgrades
-Air Compressor
-Need air dryer or filter
-Security
-Pottery Studio Floor
+
+
+
+
+
 Member storage
 Material Storage
 Security
@@ -110,15 +109,5 @@ New roof
 
 
 
-Security Working Group
-
-    
-
-Meagan : 
-
-Things to communicate to the workshop coordinators
-Signage needs
-Form to fill out defining the space, its tools, capabilities
-Get the wiki up and get the coordinators on board with fleshing it out
 
 
