@@ -1,1 +1,1 @@
-[[Requests of our Landlords]] A list of things that we feel the building needs repaired or upgraded for us to continue leasing
+[[Requests of our Landlords]] : A list of things that we feel the building needs repaired or upgraded for us to continue leasing
