@@ -1,4 +1,4 @@
-**Operations Manual**
+**Kamloops Makerspace Operations Manual**
 
 The Building Committee has agreed on a structure where all building-related issues will be filtered into 4 categories: Personnel, Maintenance, Infrastructure and Workspaces. This document will be hyperlinked to related documents, all of which is meant to be a living document as we build a system to run the operations of the facility. This is the operations manual. Every so often all or portions of this document can be quickly ported and ratified into up-to-date standing SOP’s as needed. 
 _______________________________________
